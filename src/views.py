@@ -4,7 +4,9 @@ from typing import Any
 import pandas as pd
 import requests
 from twelvedata import TDClient
-
+from dotenv import load_dotenv
+import os
+# load_dotenv()
 
 def get_day(day_time: str) -> str:
     """Функция принимает строку в формате YYYY-MM-DD HH:MM:SS для корректного приветствия"""
@@ -81,7 +83,7 @@ def user_settings_import(data: str) -> Any:
 
 
 # не применяю для простоты проверки работы
-# load_dotenv()
+#
 # API_KEY = os.getenv("Your_API_Key")
 
 
@@ -124,7 +126,7 @@ def convert(operation: dict) -> dict:
         return {"error": f"Ошибка обработки данных: {str(e)}", "currency_rates": []}
 
 
-# API_KEY_ = os.getenv("API_KEY_STOCKS")
+API_KEY_ = os.getenv("API_KEY_STOCKS")
 # Функция ниже обращается к API запрос к которой не выполняется без прямого указания ключа
 
 
